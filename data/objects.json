@@ -1,0 +1,397 @@
+[
+  {
+    "id": 1,
+    "title": "Starry Night",
+    "year": 1889,
+    "type": "painting",
+    "description": "A swirling, dream-like depiction of the night sky over a village, showcasing Van Gogh's unique post-impressionist style with bold colors and dramatic brushstrokes.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/2560px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/2560px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "https://www.moma.org/media/W1siZiIsIjQ2NzUxNyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg?sha=33c150bba5162a8e"
+    ],
+    "artist": "Vincent van Gogh",
+    "location": "Museum of Modern Art, New York"
+  },
+  {
+    "id": 2,
+    "title": "Girl with a Pearl Earring",
+    "year": 1665,
+    "type": "painting",
+    "description": "An enigmatic portrait of a girl wearing an exotic turban and a large pearl earring, often called the 'Mona Lisa of the North' for its mysterious quality.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/d/d7/Meisje_met_de_parel.jpg"
+    ],
+    "artist": "Johannes Vermeer",
+    "location": "Mauritshuis, The Hague"
+  },
+  {
+    "id": 3,
+    "title": "The Great Wave off Kanagawa",
+    "year": 1831,
+    "type": "woodblock print",
+    "description": "An iconic Japanese woodblock print depicting a towering wave threatening boats near the Japanese prefecture of Kanagawa, with Mount Fuji visible in the background.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/2560px-The_Great_Wave_off_Kanagawa.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/2560px-The_Great_Wave_off_Kanagawa.jpg",
+      "https://www.metmuseum.org/art/collection/search/45434"
+    ],
+    "artist": "Katsushika Hokusai",
+    "location": "Metropolitan Museum of Art, New York (multiple copies exist)"
+  },
+  {
+    "id": 4,
+    "title": "The Birth of Venus",
+    "year": 1485,
+    "type": "painting",
+    "description": "A masterpiece of the Italian Renaissance depicting the Roman goddess Venus emerging from the sea as a fully grown woman, as described in classical mythology.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/2560px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/2560px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+    ],
+    "artist": "Sandro Botticelli",
+    "location": "Uffizi Gallery, Florence"
+  },
+  {
+    "id": 5,
+    "title": "The Persistence of Memory",
+    "year": 1931,
+    "type": "painting",
+    "description": "A surrealist masterpiece featuring melting pocket watches in a dreamlike landscape, exploring themes of time, dreams, and the unconscious mind.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg"
+    ],
+    "artist": "Salvador Dalí",
+    "location": "Museum of Modern Art, New York"
+  },
+  {
+    "id": 6,
+    "title": "The Arnolfini Portrait",
+    "year": 1434,
+    "type": "painting",
+    "description": "A complex double portrait believed to depict Italian merchant Giovanni Arnolfini and his wife, famous for its detailed symbolism and pioneering use of oil paint.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1920px-Van_Eyck_-_Arnolfini_Portrait.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Van_Eyck_-_Arnolfini_Portrait.jpg/1920px-Van_Eyck_-_Arnolfini_Portrait.jpg"
+    ],
+    "artist": "Jan van Eyck",
+    "location": "National Gallery, London"
+  },
+  {
+    "id": 7,
+    "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+    "year": 1886,
+    "type": "painting",
+    "description": "A pointillist masterpiece depicting Parisians enjoying a Sunday afternoon in a park, created using tiny dots of pure color.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/2560px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/2560px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg"
+    ],
+    "artist": "Georges Seurat",
+    "location": "Art Institute of Chicago"
+  },
+  {
+    "id": 8,
+    "title": "Las Meninas",
+    "year": 1656,
+    "type": "painting",
+    "description": "A complex composition featuring the Spanish royal family and their entourage, famous for its enigmatic spatial construction and the artist's self-portrait.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1920px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/1920px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+    ],
+    "artist": "Diego Velázquez",
+    "location": "Museo del Prado, Madrid"
+  },
+  {
+    "id": 9,
+    "title": "The Night Watch",
+    "year": 1642,
+    "type": "painting",
+    "description": "A dramatic group portrait of a militia company, revolutionary for its use of light, shadow, and motion to create a sense of action.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Night_Watch_-_HD.jpg/2560px-The_Night_Watch_-_HD.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/The_Night_Watch_-_HD.jpg/2560px-The_Night_Watch_-_HD.jpg"
+    ],
+    "artist": "Rembrandt van Rijn",
+    "location": "Rijksmuseum, Amsterdam"
+  },
+  {
+    "id": 10,
+    "title": "American Gothic",
+    "year": 1930,
+    "type": "painting",
+    "description": "An iconic portrayal of rural American values, featuring a farmer and his daughter (often mistaken for his wife) standing before a Gothic Revival house.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg/1920px-Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg/1920px-Grant_Wood_-_American_Gothic_-_Google_Art_Project.jpg"
+    ],
+    "artist": "Grant Wood",
+    "location": "Art Institute of Chicago"
+  },
+  {
+    "id": 11,
+    "title": "The Kiss",
+    "year": 1908,
+    "type": "painting",
+    "description": "A golden, decorative portrayal of an embracing couple, exemplifying the Vienna Secession style with elaborate patterns and gold leaf.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gustav_Klimt_016.jpg/1920px-Gustav_Klimt_016.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gustav_Klimt_016.jpg/1920px-Gustav_Klimt_016.jpg"
+    ],
+    "artist": "Gustav Klimt",
+    "location": "Österreichische Galerie Belvedere, Vienna"
+  },
+  {
+    "id": 12,
+    "title": "Water Lilies",
+    "year": 1919,
+    "type": "painting",
+    "description": "Part of a series of approximately 250 oil paintings depicting Monet's flower garden at Giverny, focusing on the play of light on water.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/2560px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/2560px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg",
+      "https://www.metmuseum.org/art/collection/search/437127"
+    ],
+    "artist": "Claude Monet",
+    "location": "Various museums worldwide"
+  },
+  {
+    "id": 13,
+    "title": "The Scream",
+    "year": 1893,
+    "type": "painting",
+    "description": "An expressionist masterpiece depicting an agonized figure against a tumultuous orange sky, symbolizing modern anxiety and existential dread.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1920px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1920px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg"
+    ],
+    "artist": "Edvard Munch",
+    "location": "National Gallery of Norway, Oslo"
+  },
+  {
+    "id": 14,
+    "title": "Guernica",
+    "year": 1937,
+    "type": "painting",
+    "description": "A powerful anti-war painting depicting the horrors of the bombing of Guernica during the Spanish Civil War, rendered in black, white, and gray.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg"
+    ],
+    "artist": "Pablo Picasso",
+    "location": "Museo Reina Sofía, Madrid"
+  },
+  {
+    "id": 15,
+    "title": "The Creation of Adam",
+    "year": 1512,
+    "type": "fresco",
+    "description": "The iconic central panel of the Sistine Chapel ceiling depicting God giving life to Adam, famous for the nearly-touching fingers.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/2560px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/2560px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Creaci%C3%B3n_de_Ad%C3%A1n_%28Miguel_%C3%81ngel%29.jpg/2880px-Creaci%C3%B3n_de_Ad%C3%A1n_%28Miguel_%C3%81ngel%29.jpg"
+    ],
+    "artist": "Michelangelo",
+    "location": "Sistine Chapel, Vatican City"
+  },
+  {
+    "id": 16,
+    "title": "Impression, Sunrise",
+    "year": 1872,
+    "type": "painting",
+    "description": "The painting that gave Impressionism its name, depicting the port of Le Havre at sunrise with loose brushwork and emphasis on light and atmosphere.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/2560px-Monet_-_Impression%2C_Sunrise.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/2560px-Monet_-_Impression%2C_Sunrise.jpg"
+    ],
+    "artist": "Claude Monet",
+    "location": "Musée Marmottan Monet, Paris"
+  },
+  {
+    "id": 17,
+    "title": "Nighthawks",
+    "year": 1942,
+    "type": "painting",
+    "description": "An iconic portrayal of urban isolation, depicting people in a downtown diner late at night, viewed through the diner's large glass window.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/2560px-Nighthawks_by_Edward_Hopper_1942.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/2560px-Nighthawks_by_Edward_Hopper_1942.jpg"
+    ],
+    "artist": "Edward Hopper",
+    "location": "Art Institute of Chicago"
+  },
+  {
+    "id": 18,
+    "title": "The Garden of Earthly Delights",
+    "year": 1510,
+    "type": "triptych",
+    "description": "A fantastical triptych depicting paradise, earthly pleasures, and hell, filled with surreal imagery and moral allegory.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/2880px-The_Garden_of_earthly_delights.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/2880px-The_Garden_of_earthly_delights.jpg"
+    ],
+    "artist": "Hieronymus Bosch",
+    "location": "Museo del Prado, Madrid"
+  },
+  {
+    "id": 19,
+    "title": "Liberty Leading the People",
+    "year": 1830,
+    "type": "painting",
+    "description": "A romantic allegory of the July Revolution of 1830, featuring the personification of Liberty leading the people forward over fallen bodies.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg/2560px-Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg/2560px-Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg"
+    ],
+    "artist": "Eugène Delacroix",
+    "location": "Louvre Museum, Paris"
+  },
+  {
+    "id": 20,
+    "title": "The Milkmaid",
+    "year": 1660,
+    "type": "painting",
+    "description": "A quiet domestic scene showing a kitchen maid pouring milk, celebrated for its realistic use of light and color.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg/1920px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg"
+    ],
+    "artist": "Johannes Vermeer",
+    "location": "Rijksmuseum, Amsterdam"
+  },
+  {
+    "id": 21,
+    "title": "Café Terrace at Night",
+    "year": 1888,
+    "type": "painting",
+    "description": "A vibrant night scene of a café terrace in Arles, France, showcasing Van Gogh's distinctive use of color and perspective.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/1920px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg/1920px-Vincent_Willem_van_Gogh_-_Cafe_Terrace_at_Night_%28Yorck%29.jpg"
+    ],
+    "artist": "Vincent van Gogh",
+    "location": "Kröller-Müller Museum, Netherlands"
+  },
+  {
+    "id": 22,
+    "title": "The School of Athens",
+    "year": 1511,
+    "type": "fresco",
+    "description": "A Renaissance masterpiece depicting the great philosophers of ancient Greece, with Plato and Aristotle at the center.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/2880px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/2880px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg"
+    ],
+    "artist": "Raphael",
+    "location": "Apostolic Palace, Vatican City"
+  },
+  {
+    "id": 23,
+    "title": "Dance at the Moulin de la Galette",
+    "year": 1876,
+    "type": "painting",
+    "description": "A lively Impressionist scene of Parisians dancing and socializing at an outdoor café, capturing the joy of modern urban life.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg"
+    ],
+    "artist": "Pierre-Auguste Renoir",
+    "location": "Musée d'Orsay, Paris"
+  },
+  {
+    "id": 24,
+    "title": "The Swing",
+    "year": 1767,
+    "type": "painting",
+    "description": "A playful Rococo painting depicting a young woman on a swing, full of romantic symbolism and pastoral beauty.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Fragonard%2C_The_Swing.jpg/1920px-Fragonard%2C_The_Swing.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Fragonard%2C_The_Swing.jpg/1920px-Fragonard%2C_The_Swing.jpg"
+    ],
+    "artist": "Jean-Honoré Fragonard",
+    "location": "Wallace Collection, London"
+  },
+  {
+    "id": 25,
+    "title": "Whistler's Mother",
+    "year": 1871,
+    "type": "painting",
+    "description": "Formally titled 'Arrangement in Grey and Black No. 1', this austere portrait of the artist's mother has become an icon of American art.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Whistlers_Mother_high_res.jpg/1920px-Whistlers_Mother_high_res.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Whistlers_Mother_high_res.jpg/1920px-Whistlers_Mother_high_res.jpg"
+    ],
+    "artist": "James McNeill Whistler",
+    "location": "Musée d'Orsay, Paris"
+  },
+  {
+    "id": 26,
+    "title": "The Last Supper",
+    "year": 1498,
+    "type": "mural",
+    "description": "Leonardo's masterpiece depicting the moment Jesus announces his betrayal, famous for its composition and emotional intensity.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%C3%9Altima_Cena_-_Da_Vinci_5.jpg/2880px-%C3%9Altima_Cena_-_Da_Vinci_5.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/%C3%9Altima_Cena_-_Da_Vinci_5.jpg/2880px-%C3%9Altima_Cena_-_Da_Vinci_5.jpg"
+    ],
+    "artist": "Leonardo da Vinci",
+    "location": "Santa Maria delle Grazie, Milan"
+  },
+  {
+    "id": 27,
+    "title": "The Raft of the Medusa",
+    "year": 1819,
+    "type": "painting",
+    "description": "A dramatic depiction of the survivors of the French naval frigate Méduse, which ran aground off the coast of Mauritania.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/2560px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/2560px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg"
+    ],
+    "artist": "Théodore Géricault",
+    "location": "Louvre Museum, Paris"
+  },
+  {
+    "id": 28,
+    "title": "Sunflowers",
+    "year": 1888,
+    "type": "painting",
+    "description": "Part of a series of still life paintings of sunflowers, showcasing Van Gogh's bold use of yellow and expressive brushwork.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/1920px-Vincent_Willem_van_Gogh_127.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Vincent_Willem_van_Gogh_127.jpg/1920px-Vincent_Willem_van_Gogh_127.jpg"
+    ],
+    "artist": "Vincent van Gogh",
+    "location": "National Gallery, London"
+  },
+  {
+    "id": 29,
+    "title": "The Hay Wain",
+    "year": 1821,
+    "type": "painting",
+    "description": "A quintessential English landscape painting depicting a rural scene on the River Stour in Suffolk.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/John_Constable_-_The_Hay_Wain_%281821%29.jpg/2560px-John_Constable_-_The_Hay_Wain_%281821%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/John_Constable_-_The_Hay_Wain_%281821%29.jpg/2560px-John_Constable_-_The_Hay_Wain_%281821%29.jpg"
+    ],
+    "artist": "John Constable",
+    "location": "National Gallery, London"
+  },
+  {
+    "id": 30,
+    "title": "Ophelia",
+    "year": 1852,
+    "type": "painting",
+    "description": "A Pre-Raphaelite masterpiece depicting Shakespeare's Ophelia floating in a river before her death, surrounded by nature.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/2560px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/2560px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg"
+    ],
+    "artist": "John Everett Millais",
+    "location": "Tate Britain, London"
+  }
+]
