@@ -17,23 +17,6 @@
     "color": "Bleu cobalt profond"
   },
   {
-    "id": 2,
-    "title": "Girl with a Pearl Earring",
-    "year": 1665,
-    "type": "painting",
-    "description": "<p><strong>Girl with a Pearl Earring</strong>, often referred to as the <i>'Mona Lisa of the North'</i>, is Johannes Vermeer's most celebrated work and one of the most beloved paintings in art history. This <em>tronie</em> - a Dutch term for a character study that focuses on capturing mood and expression rather than depicting a specific person - demonstrates Vermeer's extraordinary mastery of light and color.</p><p>The painting's <strong>technical brilliance</strong> lies in Vermeer's use of <i>ultramarine pigment</i> for the turban, made from crushed lapis lazuli - more valuable than gold at the time. The luminous pearl, possibly not a real pearl but a polished piece of silver or tin, is rendered with just <strong>two brushstrokes</strong> of white paint with a touch of yellow, yet appears to glow with inner light.</p><p>The girl's <i>direct gaze</i> creates an intimate connection with viewers, enhanced by the <strong>dark background</strong> that makes her seem to emerge from shadow into light. Vermeer's signature technique of <em>'pointillés'</em> - small dots of light-colored paint - creates the illusion of light reflecting off surfaces, visible in the moisture on her lips and the highlights in her eyes.</p><p>Recent technical analysis has revealed <strong>fascinating details</strong>: the background was originally a deep green that has darkened over time, and the painting contains no preparatory drawing - Vermeer painted directly onto the canvas. The work's <i>mysterious quality</i> is enhanced by the unknown identity of the model and the painting's undocumented history before it resurfaced in 1881.</p><p>The painting has inspired numerous works of fiction, most famously Tracy Chevalier's 1999 novel and the subsequent film adaptation. Its <strong>cultural impact</strong> extends far beyond the art world, making it one of the most reproduced and recognized images in global popular culture.</p>",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg",
-    "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/0f/1665_Girl_with_a_Pearl_Earring.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/d/d7/Meisje_met_de_parel.jpg"
-    ],
-    "artist": "Johannes Vermeer",
-    "location": "Mauritshuis, The Hague",
-    "locationLink": "https://www.mauritshuis.nl",
-    "movement": "Âge d'or néerlandais",
-    "color": "Bleu outremer et jaune doré"
-  },
-  {
     "id": 3,
     "title": "The Great Wave off Kanagawa",
     "year": 1831,
