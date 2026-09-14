@@ -17,6 +17,22 @@
     "color": "Bleu cobalt profond"
   },
   {
+    "id": 2,
+    "title": "Mona Lisa",
+    "year": 1503,
+    "type": "painting",
+    "description": "<p><strong>Mona Lisa</strong> (French: <i>La Joconde</i>) by <i>Leonardo da Vinci</i> is arguably the most famous painting in the world. Believed to portray Lisa Gherardini, wife of the Florentine merchant Francesco del Giocondo, it was begun around 1503 and reworked by Leonardo over many years, travelling with him until his death in France in 1519.</p><p>The work is celebrated for its <strong>sfumato</strong> technique - imperceptibly soft transitions of tone that dissolve outlines, especially around the eyes and the enigmatic mouth. This produces the sitter's elusive, shifting expression, which seems to change depending on where the viewer looks. Leonardo's mastery of <em>atmospheric perspective</em> pushes the fantastical landscape back into a misty, dreamlike distance.</p><p>Once a well-known but not uniquely famous portrait, the painting's global celebrity was cemented by its <strong>theft from the Louvre in 1911</strong>, an event that filled newspapers worldwide. Today, protected behind glass, it draws enormous crowds daily and stands as the ultimate symbol of Western art and of the museum institution itself.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+    ],
+    "artist": "Leonardo da Vinci",
+    "location": "Louvre Museum, Paris",
+    "locationLink": "https://www.louvre.fr",
+    "movement": "Renaissance italienne",
+    "color": "Ocre doré et brun sfumato"
+  },
+  {
     "id": 3,
     "title": "The Great Wave off Kanagawa",
     "year": 1831,
@@ -24,8 +40,7 @@
     "description": "<p><strong>The Great Wave off Kanagawa</strong>, known in Japanese as <i>Kanagawa-oki nami ura</i>, stands as the most iconic image in all of Japanese art and a masterpiece of the <em>ukiyo-e</em> (pictures of the floating world) tradition. Created by Katsushika Hokusai when he was approximately 70 years old, this print represents the pinnacle of his artistic achievement.</p><p>The work employs <strong>Prussian blue</strong>, a recently imported pigment that revolutionized Japanese printmaking with its intensity and stability. The wave itself demonstrates Hokusai's mastery of <i>line and form</i> - what appears as foam and spray are actually <strong>claw-like fingers</strong> reaching toward the boats, creating a sense of menace and drama.</p><p>The composition follows the <em>golden ratio</em>, with Mount Fuji positioned at the spiral's center. The sacred mountain appears small and distant, almost swallowed by the wave's trough, yet its <strong>triangular form</strong> echoes the wave's shape, creating visual harmony. The three boats carry approximately <i>thirty men</i>, their faces hidden as they brace against nature's fury.</p><p>This print was part of Hokusai's series <strong>'Thirty-six Views of Mount Fuji'</strong>, published between 1831-1833. The series was so successful that ten additional prints were added. The wave print specifically demonstrates the Japanese aesthetic principle of <i>ma</i> (negative space), with the dramatic hollow beneath the wave being as important as the wave itself.</p><p>The image has had <strong>profound influence</strong> on Western art, particularly on Impressionist and Post-Impressionist artists like Monet, Van Gogh, and Toulouse-Lautrec during the <em>Japonisme</em> movement. Today, it remains one of the most reproduced and parodied artworks globally, appearing on everything from emoji to major brand logos.</p>",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/2560px-The_Great_Wave_off_Kanagawa.jpg",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/2560px-The_Great_Wave_off_Kanagawa.jpg",
-      "https://www.metmuseum.org/art/collection/search/45434"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Great_Wave_off_Kanagawa.jpg/2560px-The_Great_Wave_off_Kanagawa.jpg"
     ],
     "artist": "Katsushika Hokusai",
     "location": "Metropolitan Museum of Art, New York (multiple copies exist)",
@@ -169,8 +184,7 @@
     "description": "<p><strong>The Water Lilies</strong> at the Musée de l'Orangerie represents <i>Claude Monet's</i> monumental gift to France - eight massive curved panels creating an immersive <strong>panoramic environment</strong>. Offered to the state on November 12, 1918, the day after the Armistice, these works served as a symbol of peace after World War I.</p><p>Monet spent the last <strong>thirty years of his life</strong> obsessed with his water garden at Giverny, producing approximately <em>250 paintings</em> of water lilies. He designed his garden as a living artwork, importing exotic water lilies and building a Japanese bridge. The pond became his <i>'outdoor studio'</i> where he could observe the infinite variations of light, reflection, and atmosphere.</p><p>These late works show Monet pushing toward <strong>abstraction</strong> - forms dissolve into pure color and light. The water's surface becomes a <i>window between two infinities</i>: the sky reflected below and the pond depths beneath. There is no horizon line, no conventional perspective - viewers are immersed in a world of <em>floating color</em>.</p><p>Monet painted these works while suffering from <strong>severe cataracts</strong> that affected his color perception. After surgery in 1923, he was shocked by how blue everything appeared and destroyed many canvases, though he continued working until his death in 1926. The ultraviolet light he could perceive due to his aphakia (absence of lens) may have contributed to the unusual color choices in his late works.</p><p>André Masson called the Orangerie installation the <strong>'Sistine Chapel of Impressionism'</strong>. The works influenced Abstract Expressionists like Jackson Pollock and contemporary artists like Ellsworth Kelly. The installation offers what Monet intended: <i>'the refuge of a peaceful meditation in the center of a flowering aquarium'</i>.</p>",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/2560px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/2560px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg",
-      "https://www.metmuseum.org/art/collection/search/437127"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg/2560px-Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
     ],
     "artist": "Claude Monet",
     "location": "Various museums worldwide",
@@ -345,9 +359,9 @@
     "year": 1876,
     "type": "painting",
     "description": "<p><strong>Dance at the Moulin de la Galette</strong> by <i>Pierre-Auguste Renoir</i> captures the joy and vitality of Parisian social life during the Belle Époque. This large canvas (131 × 175 cm) depicts a typical Sunday afternoon at the popular outdoor dance hall in Montmartre, where working-class Parisians gathered to dance, drink, and socialize.</p><p>Renoir's <strong>Impressionist technique</strong> perfectly captures the effect of dappled sunlight filtering through the acacia trees. The flickering light creates a <em>mosaic of colors</em> across the scene - notice how the sunlight breaks up into patches of yellow, purple, and blue on the dancers' clothing and the ground. This effect, called <i>broken color</i>, allows the eye to blend the colors optically.</p><p>The <strong>composition</strong> swirls with movement and life. Renoir positioned friends and models throughout the scene: the dancers in the foreground, the seated figures at tables, the crowd in the background. Despite the apparent spontaneity, the painting was carefully planned with numerous sketches. The diagonal of the bench leads the eye into the dancing couples, creating depth and movement.</p><p>This painting celebrates <strong>modern urban leisure</strong>, a new phenomenon in the late 19th century as workers gained more free time. The Moulin de la Galette (named for the windmill and galette cakes sold there) represented the democratization of pleasure - unlike elite balls, this was entertainment for ordinary people.</p><p>Renoir transported the large canvas to the location to paint <strong>en plein air</strong>, capturing authentic light and atmosphere. The work epitomizes the Impressionist goal of depicting contemporary life with freshness and immediacy. When exhibited at the third Impressionist exhibition in 1877, critics praised its joyful atmosphere and innovative technique, establishing Renoir's reputation.</p>",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Mus%C3%A9e_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Mus%C3%A9e_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg",
     "gallery": [
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Musée_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg"
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Mus%C3%A9e_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg/2560px-Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Mus%C3%A9e_d%27Orsay_RF_2739_%28derivative_work_-_AutoContrast_edit_in_LCH_space%29.jpg"
     ],
     "artist": "Pierre-Auguste Renoir",
     "location": "Musée d'Orsay, Paris",
@@ -466,5 +480,149 @@
     "locationLink": "https://www.tate.org.uk",
     "movement": "Préraphaélisme",
     "color": "Vert aquatique et floral multicolore"
+  },
+  {
+    "id": 31,
+    "title": "Girl with a Pearl Earring",
+    "year": 1665,
+    "type": "painting",
+    "description": "<p><strong>Girl with a Pearl Earring</strong> by <i>Johannes Vermeer</i> is often called the <em>'Mona Lisa of the North'</em>. Rather than a conventional portrait, it is a <strong>tronie</strong> - a Dutch study of a head or an anonymous type, here a young woman turning to look over her shoulder, her lips slightly parted.</p><p>The painting is built on a striking contrast between the dark, empty background and the luminous face, drawing all attention to the gaze and the famous pearl. Vermeer's control of light is extraordinary: the earring is suggested with just a few deft strokes of white and grey, more an impression of a reflection than a rendered object. The blue turban uses precious <i>natural ultramarine</i>, ground from lapis lazuli.</p><p>For centuries the work was little known, selling for a trivial sum in the 19th century. Its modern fame was amplified by <strong>Tracy Chevalier's 1999 novel</strong> and the subsequent film. It remains the signature masterpiece of the Mauritshuis in The Hague.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1920px-1665_Girl_with_a_Pearl_Earring.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/1920px-1665_Girl_with_a_Pearl_Earring.jpg"
+    ],
+    "artist": "Johannes Vermeer",
+    "location": "Mauritshuis, The Hague",
+    "locationLink": "https://www.mauritshuis.nl",
+    "movement": "Âge d'or néerlandais",
+    "color": "Bleu outremer et jaune ocre"
+  },
+  {
+    "id": 32,
+    "title": "The Third of May 1808",
+    "year": 1814,
+    "type": "painting",
+    "description": "<p><strong>The Third of May 1808</strong> by <i>Francisco Goya</i> depicts the summary execution of Spanish civilians by Napoleon's soldiers in the aftermath of the Madrid uprising. Painted in 1814, it is widely regarded as one of the first truly <strong>modern paintings</strong> and a founding image of anti-war art.</p><p>Goya rejects heroic convention entirely. The victims are ordinary, terrified people; the firing squad is a faceless, mechanical mass. At the centre, a man in a <em>white shirt</em> throws his arms wide in a pose echoing the Crucifixion, a wound already visible on his hand. A harsh lantern light isolates him against the night, forcing the viewer to confront the horror directly.</p><p>The <strong>brutal honesty</strong> and raw brushwork broke with the polished history painting of the time. The work profoundly influenced later artists - Manet's <i>Execution of Emperor Maximilian</i> and Picasso's <i>Guernica</i> both descend directly from it.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/2560px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/2560px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg"
+    ],
+    "artist": "Francisco Goya",
+    "location": "Museo del Prado, Madrid",
+    "locationLink": "https://www.museodelprado.es",
+    "movement": "Romantisme",
+    "color": "Ocre terreux et blanc éclatant"
+  },
+  {
+    "id": 33,
+    "title": "Saturn Devouring His Son",
+    "year": 1823,
+    "type": "painting",
+    "description": "<p><strong>Saturn Devouring His Son</strong> by <i>Francisco Goya</i> is the most notorious of the <strong>'Black Paintings'</strong>, a series Goya painted directly onto the plaster walls of his house, the <em>Quinta del Sordo</em>, in his final years - works he never intended to exhibit or sell.</p><p>It depicts the Roman god Saturn (Cronus), who devoured his own children to prevent them from overthrowing him. Goya's version strips away all mythological grandeur: the god is a wild-eyed, emaciated figure clutching a bloodied, headless body in an image of pure, unhinged terror. The darkness and violence reflect Goya's disillusionment after war, illness, and deafness.</p><p>The murals were later transferred from wall to canvas and moved to the <strong>Prado</strong>. Deeply personal and disturbing, the Black Paintings anticipate Expressionism and Surrealism by more than a century.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/1920px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/1920px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg"
+    ],
+    "artist": "Francisco Goya",
+    "location": "Museo del Prado, Madrid",
+    "locationLink": "https://www.museodelprado.es",
+    "movement": "Romantisme",
+    "color": "Noir ténébreux et chair blafarde"
+  },
+  {
+    "id": 34,
+    "title": "Wanderer above the Sea of Fog",
+    "year": 1818,
+    "type": "painting",
+    "description": "<p><strong>Wanderer above the Sea of Fog</strong> by <i>Caspar David Friedrich</i> is the defining image of German Romanticism. A solitary man in a dark coat stands on a rocky summit, his back to us, gazing out over a landscape of mist-shrouded peaks.</p><p>The device of the <strong>Rückenfigur</strong> - a figure seen from behind - invites the viewer to step into the wanderer's place and share his contemplation. He dominates the composition yet faces an immensity that dwarfs him, embodying the Romantic theme of the individual confronting the <em>sublime</em> in nature: at once master of the view and humbled by it.</p><p>The fog conceals as much as it reveals, suggesting the unknown, the spiritual, and the limits of human understanding. The painting has become a near-universal symbol of introspection and the solitary quest, endlessly referenced in modern culture.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1920px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1920px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+    ],
+    "artist": "Caspar David Friedrich",
+    "location": "Kunsthalle Hamburg, Hamburg",
+    "locationLink": "https://www.hamburger-kunsthalle.de",
+    "movement": "Romantisme allemand",
+    "color": "Gris brumeux et bleu lointain"
+  },
+  {
+    "id": 35,
+    "title": "The Death of Marat",
+    "year": 1793,
+    "type": "painting",
+    "description": "<p><strong>The Death of Marat</strong> by <i>Jacques-Louis David</i> memorialises the murdered revolutionary journalist Jean-Paul Marat, stabbed in his bathtub by Charlotte Corday in July 1793. David, a friend and fellow revolutionary, painted it as both political propaganda and a modern secular martyrdom.</p><p>The <strong>austere composition</strong> is stripped almost bare: the upper half of the canvas is an empty dark void, focusing all attention on Marat's slumped, luminous body below. David borrows the visual language of religious art - the pose recalls a <em>Pietà</em> or a deposition of Christ - to elevate a contemporary political killing to the level of the sacred.</p><p>Idealised and serene, the image erases the disfiguring skin disease that forced Marat to work in his bath. It stands as one of the most powerful pieces of political imagery ever made and a masterpiece of Neoclassical restraint.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/1920px-Death_of_Marat_by_David.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/1920px-Death_of_Marat_by_David.jpg"
+    ],
+    "artist": "Jacques-Louis David",
+    "location": "Royal Museums of Fine Arts of Belgium, Brussels",
+    "locationLink": "https://www.fine-arts-museum.be",
+    "movement": "Néoclassicisme",
+    "color": "Vert sombre et chair pâle"
+  },
+  {
+    "id": 36,
+    "title": "La Grande Odalisque",
+    "year": 1814,
+    "type": "painting",
+    "description": "<p><strong>La Grande Odalisque</strong> by <i>Jean-Auguste-Dominique Ingres</i> depicts a reclining concubine of an Ottoman harem, turning to gaze coolly back at the viewer. Commissioned by Caroline Murat, Queen of Naples, it fuses Neoclassical polish with an exotic, sensual <em>Orientalist</em> subject.</p><p>The painting is famous for its <strong>anatomical distortions</strong>: the odalisque's back is elongated with what critics noted looked like several extra vertebrae, and her limbs are stretched and boneless. Ingres deliberately sacrificed correct anatomy for the sake of a long, sinuous, decorative line - privileging beauty of form over realism.</p><p>Contemporary critics were scandalised, but the work became a touchstone for the primacy of line and idealised form. The <strong>Guerrilla Girls</strong> later borrowed the image for their famous poster challenging the representation of women in art museums.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg/2560px-Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg/2560px-Jean_Auguste_Dominique_Ingres%2C_La_Grande_Odalisque%2C_1814.jpg"
+    ],
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "location": "Louvre Museum, Paris",
+    "locationLink": "https://www.louvre.fr",
+    "movement": "Néoclassicisme",
+    "color": "Bleu froid et chair nacrée"
+  },
+  {
+    "id": 37,
+    "title": "Olympia",
+    "year": 1863,
+    "type": "painting",
+    "description": "<p><strong>Olympia</strong> by <i>Édouard Manet</i> caused one of the great scandals of 19th-century art when it was shown at the 1865 Paris Salon. It depicts a nude woman - unmistakably a contemporary Parisian courtesan rather than a mythological goddess - reclining and staring directly, unashamedly, at the viewer.</p><p>Manet borrowed the pose from <em>Titian's Venus of Urbino</em> but stripped away every idealising convention. Olympia's <strong>confrontational gaze</strong>, the black ribbon at her throat, the orchid in her hair, and the maid bringing flowers from a client all mark her as a working woman in command of the transaction. The flat, harsh lighting and abrupt tonal contrasts flatten the body and reject academic modelling.</p><p>Critics were outraged by both the subject and the deliberately 'crude' handling of paint. Yet the painting's honesty and formal boldness made it a cornerstone of <strong>modern art</strong> and a decisive step toward Impressionism.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg/2560px-Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg/2560px-Edouard_Manet_-_Olympia_-_Google_Art_Project_3.jpg"
+    ],
+    "artist": "Édouard Manet",
+    "location": "Musée d'Orsay, Paris",
+    "locationLink": "https://www.musee-orsay.fr",
+    "movement": "Réalisme",
+    "color": "Blanc cru et noir tranchant"
+  },
+  {
+    "id": 38,
+    "title": "The Fighting Temeraire",
+    "year": 1839,
+    "type": "painting",
+    "description": "<p><strong>The Fighting Temeraire</strong> by <i>J. M. W. Turner</i> shows the veteran warship HMS Temeraire, a hero of the Battle of Trafalgar, being towed up the Thames by a small, dark steam tug to be broken up for scrap in 1838.</p><p>The painting is a poignant meditation on the passing of an era. The <strong>ghostly, luminous sailing ship</strong> - pale and majestic - is dragged toward its end by a squat, smoke-belching steamer, a vivid symbol of the age of sail yielding to the industrial age of steam. A magnificent <em>sunset</em> blazes across the sky, at once a natural spectacle and an elegy.</p><p>Turner's dissolving forms, atmospheric light, and near-abstract handling of colour anticipate Impressionism. Voted Britain's greatest painting in a public poll, it remains one of the National Gallery's most cherished works. Turner refused to ever sell it.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_berth_to_be_broken_up.jpg/2560px-Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_berth_to_be_broken_up.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_berth_to_be_broken_up.jpg/2560px-Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_berth_to_be_broken_up.jpg"
+    ],
+    "artist": "J. M. W. Turner",
+    "location": "National Gallery, London",
+    "locationLink": "https://www.nationalgallery.org.uk",
+    "movement": "Romantisme anglais",
+    "color": "Or crépusculaire et bleu vaporeux"
+  },
+  {
+    "id": 39,
+    "title": "The Anatomy Lesson of Dr Nicolaes Tulp",
+    "year": 1632,
+    "type": "painting",
+    "description": "<p><strong>The Anatomy Lesson of Dr Nicolaes Tulp</strong> by <i>Rembrandt van Rijn</i> is an early masterpiece that launched the young painter's Amsterdam career. It records a public dissection led by Dr Nicolaes Tulp, the city's official anatomist, before an audience of surgeons who paid to be included in the group portrait.</p><p>Rembrandt transforms the static <strong>civic group portrait</strong> into a scene of drama and psychological tension. Instead of lining the sitters up, he clusters them asymmetrically around the pale cadaver, each leaning in with a distinct expression of concentration or curiosity. Tulp demonstrates the muscles of the arm with a pair of forceps, giving the composition a clear intellectual focus.</p><p>The precise <em>chiaroscuro</em>, the individualised faces, and the sheer narrative energy already announce the qualities that would define Rembrandt's genius. The corpse is that of an executed criminal, Aris Kindt - such dissections were legally permitted only on convicted felons.</p>",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1920px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg",
+    "gallery": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1920px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg"
+    ],
+    "artist": "Rembrandt van Rijn",
+    "location": "Mauritshuis, The Hague",
+    "locationLink": "https://www.mauritshuis.nl",
+    "movement": "Âge d'or néerlandais",
+    "color": "Noir profond et chair livide"
   }
 ]
